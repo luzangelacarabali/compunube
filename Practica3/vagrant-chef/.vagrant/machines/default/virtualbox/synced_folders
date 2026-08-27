@@ -1,0 +1,1 @@
+{"virtualbox":{"/vagrant":{"guestpath":"/vagrant","hostpath":"/home/luzangela/vagrant-chef","disabled":false,"__vagrantfile":true},"v-csc-065bed1bd":{"id":"v-csc-065bed1bd","guestpath":"/tmp/vagrant-chef/2141079ac975971fa7f116a8f49e24d9/cookbooks","hostpath":"/home/luzangela/vagrant-chef/cookbooks","disabled":false,"__vagrantfile":true}}}
